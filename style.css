@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+}
+
+header, footer {
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Responsive Boxes */
+.box-container {
+  display: flex;
+  gap: 20px;
+}
+
+.box {
+  flex: 1;
+  padding: 30px;
+  background-color: #2196F3;
+  color: white;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* Quiz Section */
+.quiz-section ul {
+  list-style: none;
+  margin: 10px 0;
+}
+
+.quiz-section li {
+  margin-bottom: 8px;
+}
+
+.quiz-section button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background-color: #FF9800;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Joke Section */
+.api-section button {
+  padding: 10px 20px;
+  background-color: #673AB7;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.api-section p {
+  margin-top: 15px;
+  font-style: italic;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .box-container {
+    flex-direction: column;
+  }
+
+  .box {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .box {
+    font-size: 16px;
+    padding: 20px;
+  }
+
+  .quiz-section button, .api-section button {
+    width: 100%;
+  }
+}
